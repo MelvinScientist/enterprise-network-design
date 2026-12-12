@@ -1,4 +1,3 @@
-Warning: fsr was declared with const; use let for reassignable variables.
 # Enterprise Network Design — Orichama
 
 ![Networking](https://img.shields.io/badge/Networking-7B1113?style=for-the-badge)
