@@ -29,6 +29,16 @@ The repository includes the project report, network plan and cost estimate. The 
 | `network-design.pdf` | Network plan |
 | `budget.xlsx` | Equipment and cost estimate |
 
+## Project Structure
+
+```text
+enterprise-network-design/
+├── technical-report-pt-PT.docx
+├── network-design.pdf
+├── budget.xlsx
+└── README.md
+```
+
 ## Skills Demonstrated
 
 - Enterprise network design
