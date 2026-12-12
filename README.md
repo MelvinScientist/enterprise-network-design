@@ -154,6 +154,6 @@ Academic Project — Enterprise Network Design
 
 ### Enterprise Network Design
 
-*Connecting locations through secure and structured network architecture.*
+*🔴 Connecting locations through secure and structured network architecture.*
 
 </div>
